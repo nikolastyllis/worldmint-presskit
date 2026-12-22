@@ -9,7 +9,7 @@
 
   <platforms>
     <platform>
-      <name>Steam (Windows)</name>
+      <name>Steam (Windows, macOS, Linux)</name>
     </platform>
   </platforms>
 
